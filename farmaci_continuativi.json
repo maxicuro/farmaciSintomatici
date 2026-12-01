@@ -113,10 +113,17 @@
         "fasi":  [
                      {
                          "dataInizio":  "2026-10-15",
-                         "dataFine":  null,
+                         "dataFine":  "2026-11-26",
                          "dosaggio":  "2.5mg 1cp/die (sera)",
                          "prescrittore":  "Psichiatra dott.ssa Isabella Montefiori",
                          "note":  "inizio terapia"
+                     },
+                     {
+                         "dataInizio":  "2026-11-27",
+                         "dataFine":  null,
+                         "dosaggio":  "2x2.5mg 2cp/die (sera)",
+                         "prescrittore":  "Psichiatra dott.ssa Isabella Montefiori",
+                         "note":  "aumento dose da 1cp a 2cp"
                      }
                  ]
     }
