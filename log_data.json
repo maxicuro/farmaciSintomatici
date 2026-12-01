@@ -3694,5 +3694,148 @@
         "tipoSintomo":  "Emicrania",
         "efficacia":  "",
         "note":  ""
+    },
+    {
+        "id":  "s20261127a",
+        "data":  "2026-11-27",
+        "ora":  "mattino",
+        "farmaco":  "Bupropione",
+        "dosaggio":  "150mg",
+        "livelloDolore":  null,
+        "tipoSintomo":  "",
+        "efficacia":  "",
+        "note":  ""
+    },
+    {
+        "id":  "s20261127b",
+        "data":  "2026-11-27",
+        "ora":  "sera",
+        "farmaco":  "Olanzapina",
+        "dosaggio":  "2.5mg",
+        "livelloDolore":  null,
+        "tipoSintomo":  "",
+        "efficacia":  "",
+        "note":  "2cp - aumento dose"
+    },
+    {
+        "id":  "s20261127c",
+        "data":  "2026-11-27",
+        "ora":  "sera",
+        "farmaco":  "Olanzapina",
+        "dosaggio":  "2.5mg",
+        "livelloDolore":  null,
+        "tipoSintomo":  "",
+        "efficacia":  "",
+        "note":  "2cp - aumento dose"
+    },
+    {
+        "id":  "s20261128a",
+        "data":  "2026-11-28",
+        "ora":  "mattino",
+        "farmaco":  "Bupropione",
+        "dosaggio":  "150mg",
+        "livelloDolore":  null,
+        "tipoSintomo":  "",
+        "efficacia":  "",
+        "note":  ""
+    },
+    {
+        "id":  "s20261128b",
+        "data":  "2026-11-28",
+        "ora":  "sera",
+        "farmaco":  "Olanzapina",
+        "dosaggio":  "2.5mg",
+        "livelloDolore":  null,
+        "tipoSintomo":  "",
+        "efficacia":  "",
+        "note":  "2cp"
+    },
+    {
+        "id":  "s20261128c",
+        "data":  "2026-11-28",
+        "ora":  "sera",
+        "farmaco":  "Olanzapina",
+        "dosaggio":  "2.5mg",
+        "livelloDolore":  null,
+        "tipoSintomo":  "",
+        "efficacia":  "",
+        "note":  "2cp"
+    },
+    {
+        "id":  "s20261128d",
+        "data":  "2026-11-28",
+        "ora":  "",
+        "farmaco":  "Rizatriptan",
+        "dosaggio":  "10mg",
+        "livelloDolore":  6,
+        "tipoSintomo":  "Emicrania",
+        "efficacia":  "",
+        "note":  ""
+    },
+    {
+        "id":  "s20261129a",
+        "data":  "2026-11-29",
+        "ora":  "mattino",
+        "farmaco":  "Bupropione",
+        "dosaggio":  "150mg",
+        "livelloDolore":  null,
+        "tipoSintomo":  "",
+        "efficacia":  "",
+        "note":  ""
+    },
+    {
+        "id":  "s20261129b",
+        "data":  "2026-11-29",
+        "ora":  "sera",
+        "farmaco":  "Olanzapina",
+        "dosaggio":  "2.5mg",
+        "livelloDolore":  null,
+        "tipoSintomo":  "",
+        "efficacia":  "",
+        "note":  "2cp"
+    },
+    {
+        "id":  "s20261129c",
+        "data":  "2026-11-29",
+        "ora":  "sera",
+        "farmaco":  "Olanzapina",
+        "dosaggio":  "2.5mg",
+        "livelloDolore":  null,
+        "tipoSintomo":  "",
+        "efficacia":  "",
+        "note":  "2cp"
+    },
+    {
+        "id":  "s20261130a",
+        "data":  "2026-11-30",
+        "ora":  "mattino",
+        "farmaco":  "Bupropione",
+        "dosaggio":  "150mg",
+        "livelloDolore":  null,
+        "tipoSintomo":  "",
+        "efficacia":  "",
+        "note":  ""
+    },
+    {
+        "id":  "s20261130b",
+        "data":  "2026-11-30",
+        "ora":  "sera",
+        "farmaco":  "Olanzapina",
+        "dosaggio":  "2.5mg",
+        "livelloDolore":  null,
+        "tipoSintomo":  "",
+        "efficacia":  "",
+        "note":  "2cp"
+    },
+    {
+        "id":  "s20261130c",
+        "data":  "2026-11-30",
+        "ora":  "sera",
+        "farmaco":  "Olanzapina",
+        "dosaggio":  "2.5mg",
+        "livelloDolore":  null,
+        "tipoSintomo":  "",
+        "efficacia":  "",
+        "note":  "2cp"
     }
 ]
