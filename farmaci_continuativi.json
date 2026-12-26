@@ -49,10 +49,17 @@
                      },
                      {
                          "dataInizio":  "2026-10-15",
-                         "dataFine":  null,
+                         "dataFine":  "2026-12-09",
                          "dosaggio":  "150mg 1cp/die (mattino)",
                          "prescrittore":  "Psichiatra dott.ssa Isabella Montefiori",
                          "note":  "riduzione da 300mg"
+                     },
+                     {
+                         "dataInizio":  "2026-12-10",
+                         "dataFine":  null,
+                         "dosaggio":  "300mg 1cp/die (mattino)",
+                         "prescrittore":  "Psichiatra dott.ssa Isabella Montefiori",
+                         "note":  "aumento da 150mg"
                      }
                  ]
     },
